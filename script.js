@@ -1,61 +1,52 @@
-// Function to add 3D hover effects to the sections
-document.querySelectorAll('.card, .skill-card, .project-card').forEach(item => {
-    item.addEventListener('mousemove', (e) => {
-        let x = (e.clientX / window.innerWidth) * 100;
-        let y = (e.clientY / window.innerHeight) * 100;
-        item.style.transform = `perspective(800px) rotateX(${y - 50}deg) rotateY(${x - 50}deg)`;
-    });
-    item.addEventListener('mouseleave', () => {
-        item.style.transform = `perspective(800px) rotateX(0deg) rotateY(0deg)`;
-    });
+// Set current year in footer
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Dark / Light Mode Toggle
+const themeToggle = document.getElementById("theme-toggle");
+themeToggle.addEventListener("click", () => {
+  document.body.classList.toggle("light-mode");
+  themeToggle.textContent = document.body.classList.contains("light-mode") ? "🌙" : "☀️";
 });
 
-// Get the scroll-to-top button
-const scrollToTopBtn = document.getElementById("scrollToTopBtn");
+// Typing effect for role subtitle
+const roles = [
+  "Full-Stack Software Developer",
+  "C# & SQL Backend Developer",
+  "Web Developer (HTML, CSS, JS)"
+];
+let roleIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+const typingElement = document.querySelector(".typing-text");
 
-// Function to check if an element is in the viewport
-function isInViewport(element) {
-    const rect = element.getBoundingClientRect();
-    return rect.top >= 0 && rect.bottom <= window.innerHeight;
+function typeEffect() {
+  const currentRole = roles[roleIndex];
+  typingElement.textContent = currentRole.substring(0, charIndex);
+
+  if (!isDeleting && charIndex < currentRole.length) {
+    charIndex++;
+    setTimeout(typeEffect, 90);
+  } else if (isDeleting && charIndex > 0) {
+    charIndex--;
+    setTimeout(typeEffect, 50);
+  } else {
+    isDeleting = !isDeleting;
+    if (!isDeleting) {
+      roleIndex = (roleIndex + 1) % roles.length;
+    }
+    setTimeout(typeEffect, 1200);
+  }
 }
 
-// Show the scroll-to-top button when the user scrolls down
-window.addEventListener('scroll', () => {
-    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
-        scrollToTopBtn.style.display = "block"; // Show button
-    } else {
-        scrollToTopBtn.style.display = "none"; // Hide button
-    }
+typeEffect();
 
-    // Handle fade-in on scroll for sections and project cards
-    document.querySelectorAll("section").forEach(section => {
-        if (isInViewport(section)) {
-            section.classList.add("visible", "fade-in-scroll");
-        }
-    });
+// Contact form feedback
+const contactForm = document.getElementById("contact-form");
+const formStatus = document.getElementById("form-status");
 
-    // Fade-in navbar on scroll
-    const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 100) {
-        navbar.classList.add('visible');
-    } else {
-        navbar.classList.remove('visible');
-    }
-
-    // Add zoom-in effect to project cards
-    document.querySelectorAll('.project-card').forEach(card => {
-        if (isInViewport(card)) {
-            card.classList.add('visible', 'zoomInOnScroll');
-        }
-    });
+contactForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const name = document.getElementById("name").value.trim();
+  formStatus.textContent = `Thanks, ${name}! Your message has been received.`;
+  contactForm.reset();
 });
-
-// Scroll to the top when the button is clicked
-scrollToTopBtn.onclick = function () {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth" // Smooth scroll effect
-    });
-};
-
- 
