@@ -3,13 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dhamodharan G | Full-Stack Software Developer</title>
+  <meta name="description" content="Portfolio of Dhamodharan G — Software Developer skilled in C#, SQL, HTML, CSS, and JavaScript." />
+  <title>Dhamodharan G | Software Developer</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">Dhamodharan<span>.G</span></div>
-    <nav>
+    <a href="#home" class="logo">Dhamodharan<span>.G</span></a>
+
+    <nav aria-label="Primary Navigation">
       <ul class="nav-links">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -18,116 +20,142 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <button id="theme-toggle" aria-label="Toggle Theme">☀️</button>
+
+    <button id="theme-toggle" type="button" aria-label="Toggle light and dark theme">☀️</button>
   </header>
 
-  <!-- Hero Section with code.mp4 -->
-  <section id="home" class="hero">
-    <video autoplay muted loop playsinline class="bg-video">
-      <source src="code.mp4" type="video/mp4" />
-    </video>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <p class="greeting">Hello, I'm</p>
-      <h1>Dhamodharan G</h1>
-      <h2 class="typing-text">Full-Stack Software Developer</h2>
-      <p class="hero-desc">
-        Building scalable web applications and database-driven solutions using C#, SQL, HTML, CSS, and JavaScript.
-      </p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn primary">View Projects</a>
-        <a href="#contact" class="btn secondary">Contact Me</a>
-      </div>
-    </div>
-  </section>
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero" aria-label="Introduction">
+      <video autoplay muted loop playsinline class="bg-video" aria-hidden="true">
+        <source src="code.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <h2 class="section-title">About Me</h2>
-    <div class="about-card">
-      <p>
-        I am <strong>Dhamodharan G</strong>, a software developer passionate about designing clean user interfaces and reliable backend architectures. I specialize in building full-stack applications with <strong>C#</strong> and <strong>SQL</strong> on the backend, paired with responsive <strong>HTML, CSS, and JavaScript</strong> on the frontend.
-      </p>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="section">
-    <h2 class="section-title">Technical Skills</h2>
-    <div class="skills-grid">
-      <div class="skill-card" data-skill="C#">
-        <h3>C#</h3>
-        <p>Object-oriented programming, ASP.NET MVC, APIs, and business logic architecture.</p>
-        <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
-      </div>
-
-      <div class="skill-card" data-skill="SQL">
-        <h3>SQL</h3>
-        <p>Relational database design, stored procedures, indexing, and query optimization.</p>
-        <div class="progress-bar"><div class="progress" style="width: 88%"></div></div>
-      </div>
-
-      <div class="skill-card" data-skill="HTML">
-        <h3>HTML5</h3>
-        <p>Semantic markup, accessible web structure, and SEO-friendly layouts.</p>
-        <div class="progress-bar"><div class="progress" style="width: 95%"></div></div>
-      </div>
-
-      <div class="skill-card" data-skill="CSS">
-        <h3>CSS3</h3>
-        <p>Responsive Flexbox/Grid layouts, animations, and modern UI styling.</p>
-        <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
-      </div>
-
-      <div class="skill-card" data-skill="JavaScript">
-        <h3>JavaScript</h3>
-        <p>DOM manipulation, asynchronous API calls, interactive UI features, and ES6+.</p>
-        <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="section">
-    <h2 class="section-title">Featured Projects</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <h3>E-Commerce Web Platform</h3>
-        <p>Full-stack storefront with dynamic product catalogs, search filtering, and SQL-backed inventory management.</p>
-        <div class="tags">
-          <span>C#</span><span>SQL</span><span>JavaScript</span><span>CSS</span>
+      <div class="hero-content">
+        <p class="greeting">Hello, I'm</p>
+        <h1>Dhamodharan G</h1>
+        <h2 class="typing-text" aria-live="polite">Full-Stack Software Developer</h2>
+        <p class="hero-desc">
+          Building reliable web applications and database-driven solutions using C#, SQL, HTML, CSS, and JavaScript.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
         </div>
       </div>
+    </section>
 
-      <div class="project-card">
-        <h3>Enterprise Data Management System</h3>
-        <p>Automated reporting and CRUD dashboard powered by optimized SQL stored procedures and clean C# service layers.</p>
-        <div class="tags">
-          <span>C#</span><span>SQL</span><span>HTML</span>
-        </div>
+    <!-- About Section -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <h2 id="about-heading" class="section-title">About Me</h2>
+      <div class="about-card">
+        <p>
+          I am <strong>Dhamodharan G</strong>, a developer focused on clean frontend interfaces and structured backend systems. I work with <strong>C#</strong> and <strong>SQL</strong> for application logic and data management, alongside <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong> for responsive web experiences.
+        </p>
       </div>
+    </section>
 
-      <div class="project-card">
-        <h3>Interactive Portfolio Website</h3>
-        <p>Responsive personal portfolio featuring background video integration, theme switching, and smooth navigation.</p>
-        <div class="tags">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span>
-        </div>
+    <!-- Skills Section -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-title">My Skills</h2>
+      <div class="skills-grid">
+        <article class="skill-card" data-skill="C#">
+          <h3>C#</h3>
+          <p>Object-oriented programming, backend business logic, and web application development.</p>
+          <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="C# proficiency">
+            <div class="progress" style="width: 90%"></div>
+          </div>
+        </article>
+
+        <article class="skill-card" data-skill="HTML">
+          <h3>HTML</h3>
+          <p>Semantic document structure, accessibility, and clean markup practices.</p>
+          <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="HTML proficiency">
+            <div class="progress" style="width: 95%"></div>
+          </div>
+        </article>
+
+        <article class="skill-card" data-skill="CSS">
+          <h3>CSS</h3>
+          <p>Responsive layouts with Flexbox and Grid, visual styling, and smooth transitions.</p>
+          <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="CSS proficiency">
+            <div class="progress" style="width: 90%"></div>
+          </div>
+        </article>
+
+        <article class="skill-card" data-skill="JavaScript">
+          <h3>JavaScript</h3>
+          <p>Interactive UI behavior, DOM manipulation, form handling, and client-side logic.</p>
+          <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency">
+            <div class="progress" style="width: 85%"></div>
+          </div>
+        </article>
+
+        <article class="skill-card" data-skill="SQL">
+          <h3>SQL</h3>
+          <p>Relational schemas, queries, stored procedures, and data integrity.</p>
+          <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="SQL proficiency">
+            <div class="progress" style="width: 88%"></div>
+          </div>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section">
-    <h2 class="section-title">Get In Touch</h2>
-    <form id="contact-form" class="contact-form">
-      <input type="text" id="name" placeholder="Your Name" required />
-      <input type="email" id="email" placeholder="Your Email" required />
-      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn primary">Send Message</button>
-      <p id="form-status" class="form-status"></p>
-    </form>
-  </section>
+    <!-- Projects Section -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div>
+            <h3>Web Storefront &amp; Catalog Module</h3>
+            <p>Interactive web features and structured data workflows built for responsive browsing and clear user journeys.</p>
+          </div>
+          <div class="tags">
+            <span>C#</span><span>SQL</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>Database &amp; Reporting Utilities</h3>
+            <p>SQL queries and backend routines designed for accurate record management, filtering, and auditing.</p>
+          </div>
+          <div class="tags">
+            <span>C#</span><span>SQL</span><span>HTML</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>Personal Developer Portfolio</h3>
+            <p>Static portfolio site featuring video hero styling, light/dark mode toggle, and skill showcase cards.</p>
+          </div>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" class="section-title">Contact</h2>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label for="name" class="sr-only">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required />
+
+        <label for="email" class="sr-only">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Your Email" required />
+
+        <label for="message" class="sr-only">Your Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
 
   <footer>
     <p>&copy; <span id="year"></span> Dhamodharan G. All rights reserved.</p>
