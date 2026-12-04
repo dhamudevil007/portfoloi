@@ -1,210 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Dhamodharan G Portfolio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhamodharan G | Full-Stack Software Developer</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">My Portfolio</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#about">About Me</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
+  <header class="navbar">
+    <div class="logo">Dhamodharan<span>.G</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
-    
-<!-- Scroll to Top Button -->
-<button id="scrollToTopBtn" class="btn btn-primary">
-    <i class="fas fa-arrow-up"></i> <!-- Icon for Scroll to Top -->
-</button>
+    <button id="theme-toggle" aria-label="Toggle Theme">☀️</button>
+  </header>
 
-    <!-- Hero Section -->
-    <header class="hero text-center" id="home">
-        <div class="video-background">
-            <video autoplay muted loop id="background-video">
-                <source src="code.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
+  <!-- Hero Section with code.mp4 -->
+  <section id="home" class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="code.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="greeting">Hello, I'm</p>
+      <h1>Dhamodharan G</h1>
+      <h2 class="typing-text">Full-Stack Software Developer</h2>
+      <p class="hero-desc">
+        Building scalable web applications and database-driven solutions using C#, SQL, HTML, CSS, and JavaScript.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-card">
+      <p>
+        I am <strong>Dhamodharan G</strong>, a software developer passionate about designing clean user interfaces and reliable backend architectures. I specialize in building full-stack applications with <strong>C#</strong> and <strong>SQL</strong> on the backend, paired with responsive <strong>HTML, CSS, and JavaScript</strong> on the frontend.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card" data-skill="C#">
+        <h3>C#</h3>
+        <p>Object-oriented programming, ASP.NET MVC, APIs, and business logic architecture.</p>
+        <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+      </div>
+
+      <div class="skill-card" data-skill="SQL">
+        <h3>SQL</h3>
+        <p>Relational database design, stored procedures, indexing, and query optimization.</p>
+        <div class="progress-bar"><div class="progress" style="width: 88%"></div></div>
+      </div>
+
+      <div class="skill-card" data-skill="HTML">
+        <h3>HTML5</h3>
+        <p>Semantic markup, accessible web structure, and SEO-friendly layouts.</p>
+        <div class="progress-bar"><div class="progress" style="width: 95%"></div></div>
+      </div>
+
+      <div class="skill-card" data-skill="CSS">
+        <h3>CSS3</h3>
+        <p>Responsive Flexbox/Grid layouts, animations, and modern UI styling.</p>
+        <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+      </div>
+
+      <div class="skill-card" data-skill="JavaScript">
+        <h3>JavaScript</h3>
+        <p>DOM manipulation, asynchronous API calls, interactive UI features, and ES6+.</p>
+        <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>E-Commerce Web Platform</h3>
+        <p>Full-stack storefront with dynamic product catalogs, search filtering, and SQL-backed inventory management.</p>
+        <div class="tags">
+          <span>C#</span><span>SQL</span><span>JavaScript</span><span>CSS</span>
         </div>
-        <div class="container ">
-            <h1 class="display-3 text-light ">Hi, I'm Cs.vignesh</h1><br>
-            <h2 class="lead text-light typing"> Web Developer </h2>
+      </div>
+
+      <div class="project-card">
+        <h3>Enterprise Data Management System</h3>
+        <p>Automated reporting and CRUD dashboard powered by optimized SQL stored procedures and clean C# service layers.</p>
+        <div class="tags">
+          <span>C#</span><span>SQL</span><span>HTML</span>
         </div>
-    </header>
+      </div>
 
-    <!-- About Me Section -->
-    <section class="about" id="about">
-    
-        <div class="container text-center">
-            <h2 class="glow">About Me</h2>
-            <div class="row justify-content-center">
-                <div class="col-md-6 col-lg-4">
-                    <div class="card shadow-lg">
-                        <img src="https://via.placeholder.com/300" class="card-img-top" alt="Profile Picture">
-                        <div class="card-body">
-                            <h5 class="card-title">Web Developer</h5>
-                            <p class="card-text"> I’m constantly learning and keeping up with the latest trends in web development to ensure I provide modern, efficient, and high-quality web experiences. I enjoy tackling new challenges and building solutions that are both user-friendly and visually appealing.
-                            , and modern websites using the latest web technologies like HTML, CSS, JavaScript,Bootstrap,php, and more.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="project-card">
+        <h3>Interactive Portfolio Website</h3>
+        <p>Responsive personal portfolio featuring background video integration, theme switching, and smooth navigation.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Skills Section -->
-    <section class="skills  " id="skills">
-        <div class="container text-center  ">
-            <h2 class="glow">Skills</h2>
-            <div class="row ">
-                <div class="col-md-4">
-                    <div class="skill-card ">
-                        <i class="fab fa-html5" style="font-size: 40px; color: #E44D26;"></i> <!-- HTML5 Icon -->
-                        <h4>HTML 5</h4>
-                        <p>Expert</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="skill-card ">
-                        <i class="fab fa-css3-alt" style="font-size: 40px; color: #2965F1;"></i> <!-- CSS3 Icon -->
-                        <h4>CSS3</h4>
-                        <p>Expert</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="skill-card">
-                       <i class="fab fa-bootstrap" style="font-size: 40px; color: #563D7C;"></i>  
-                        <h4>Bootstrap</h4>
-                        <p>Expert</p> 
-                    </div>
-                </div>
-                 
-                <div class="col-md-4">
-                    <div class="skill-card ">
-                        <i class="fab fa-js" style="font-size: 40px; color: #F7DF1E;"></i>  
-                        <h4>JavaScript</h4>
-                        <p>Intermediate</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="skill-card">
-                        <i class="fab fa-php" style="font-size: 40px; color: #8993be;"></i> 
-                        <h4>Php</h4>
-                        <p>Intermediate</p> 
-                    </div>
-                </div> 
-                
-                
-                <div class="col-md-4">
-                    <div class="skill-card">
-                        <i class="fas fa-database" style="font-size: 40px; color: #00758F;"></i> <!-- SQL Icon -->
-                        <h4>MYSQL</h4>
-                        <p>Intermediate</p>
-                    </div>
-                </div> 
-                
-                <!-- Added WordPress Skill Card -->
-            <div class="col-md-4">
-                <div class="skill-card ">
-                    <i class="fab fa-wordpress" style="font-size: 40px; color: #21759B;"></i> <!-- WordPress Icon -->
-                    <h4>WordPress</h4>
-                    <p>Intermediate</p>
-                </div>
-            </div>
-            
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Get In Touch</h2>
+    <form id="contact-form" class="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </section>
 
-                 <div class="col-md-4">
-                    <div class="skill-card">
-                        <i class="fab fa-laravel" style="font-size: 40px; color: #ff2d20;"></i><!-- Laravel Icon -->
-                        <h4>Laravel</h4>
-                        <p>Beginner</p> 
-                    </div>
-                </div>
-                
-            </div>
-        </div>
-    </section>
+  <footer>
+    <p>&copy; <span id="year"></span> Dhamodharan G. All rights reserved.</p>
+  </footer>
 
-    <!-- Projects Section -->
-    <section class="projects" id="projects">
-        <div class="container text-center">
-            <h2 class="glow">Projects</h2>
-            <div class="row">
-                <div class="col-md-4">
-                    <div class="project-card shadow-lg ">
-                        <h4>Project 1</h4>
-                        <p>Web development project using React and do.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="project-card shadow-lg">
-                        <h4>Project 2</h4>
-                        <p>Landing page with HTML, CSS, and JavaScript.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="project-card shadow-lg">
-                        <h4>Project 3</h4>
-                        <p>Full-stack application with Node.js and Express.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <div class="container text-center">
-            <h2 class="glow">Contact</h2>
-            <form action="https://api.web3forms.com/submit" method="post">
-                <input type="hidden" name="access_key" value="66e1c35c-e5ee-4bb7-bc8e-7816a26395e0">
-                <input type="text" name="Name class="form-control mb-2" placeholder="Your Name" required>
-                <input type="email" name="Email" class="form-control mb-2" placeholder="Your Email" required>
-                <textarea  name="Message" class="form-control mb-2" placeholder="Your Message" required></textarea>
-                <button type="submit" class="btn btn-primary">Send Message</button>
-            </form>
-        </div>
-    </section>
-
-    <footer class="text-center py-4">
-  <p>&copy; 2025 Cs.vignesh. All Rights Reserved.</p>
-  <div>
-      <a href="https://www.linkedin.com/in/yourprofile" target="_blank" class="btn btn-outline-light">
-          <i class="fab fa-linkedin"></i> LinkedIn
-      </a>
-      <a href="https://github.com/csvignesh2002" target="_blank" class="btn btn-outline-light">
-          <i class="fab fa-github"></i> GitHub
-      </a>
-  </div>
-</footer>
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
